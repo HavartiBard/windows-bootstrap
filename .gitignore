@@ -1,0 +1,33 @@
+# Log files
+*.log
+C:\Logs\
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Sensitive files
+*.pem
+*.key
+*-private.pub
+id_rsa*
+id_ed25519*
+!ssh-keys/authorized_keys
+
+# Temporary
+*.tmp
+temp/
+tmp/
+
+# Docker
+.docker/
+docker-compose.override.yml
+
+# WSL
+.wslconfig
